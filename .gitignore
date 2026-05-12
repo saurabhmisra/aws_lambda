@@ -1,0 +1,28 @@
+# Build artifacts
+*.zip
+layer_build/
+__pycache__/
+*.pyc
+*.pyo
+
+# Lambda invoke output
+response.json
+
+# Generated IAM policies (created on-the-fly by deploy.sh)
+trust-policy.json
+s3-read-policy.json
+
+# Python virtual environments
+ml-env/
+venv/
+.venv/
+
+# Trained model artifact — keep it OUT of git. Models live in S3.
+# (Remove this line if you want to commit the toy model for demo purposes.)
+*.joblib
+
+# Editor / OS noise
+.DS_Store
+.vscode/
+.idea/
+*.swp
